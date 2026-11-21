@@ -1,0 +1,33 @@
+FoodLoop is a food-sharing website for Bangladesh. It aims to reduce food waste and help people get food that would otherwise be thrown away. 
+
+What it does:
+
+Restaurants, bakeries, cafes and individuals list their leftover food. Each item is either free (a donation) or discounted (for sale). Customers browse what's available, choose a quantity, and request or order it. Everything is pickup only, with no delivery.
+
+Three types of users:
+
+Provider (restaurant, bakery or individual):
+Adds, edits and deletes food listings.
+Accepts or rejects requests, then marks food as collected.
+Accepting a request reduces the stock automatically.
+
+Customer (student, individual or family):
+Searches and filters food by name, category, and free vs. sale.
+Requests free food or orders discounted food.
+Follows each request's status (pending, accepted, completed) on the My Activity page.
+
+Admin:
+Sees totals for users, food listings, donations completed and sales completed.
+Blocks or unblocks users.
+Removes listings and monitors all requests.
+
+Pages:
+
+Home, Explore Food, Login, Registration, Customer dashboard, Provider dashboard and Admin dashboard.
+
+How it's built:
+
+It uses plain HTML, CSS and JavaScript. All data (users, food, requests) is saved in the browser's localStorage, so it needs no server or database yet. It's a working prototype of the full idea, with a clear next step: connect a real database so data is shared between all users.
+
+In one-line :
+"FoodLoop is a web platform that connects food providers with customers and people in need, so surplus food is donated or sold at a discount instead of being wasted."
